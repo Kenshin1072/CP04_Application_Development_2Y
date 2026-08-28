@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Energy Consumption Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Energy Consumption Calculator</h1>
+      <p class="subtitle">Calculate your monthly energy consumption</p>
+
+      <form id="calculator-form">
+        <label for="power">Power (Watts):</label>
+        <input type="number" id="power" name="power" required />
+
+        <label for="time">Hours (per day):</label>
+        <input type="number" id="time" name="time" required />
+
+        <label for="days">Days (per month):</label>
+        <input type="number" id="days" name="days" required />
+
+        <div class="buttons">
+          <button type="submit">Calculate</button>
+
+          <button type="button" id="clear">Reset</button>
+        </div>
+      </form>
+      <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
